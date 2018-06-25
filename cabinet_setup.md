@@ -35,7 +35,8 @@ Else, You can find the driver for it in C:\KUKA\Hardware\Drivers\.
 Sometimes you will find there two folders for different Ethernet controllers, check within the Device Manager which one you need.
 
 5. **Reboot and open Start -> View network connections again**   
-Change the settings (IP address) of the **new** Ethernet adapter to the one you want to use - within the Network adapter settings in Windows. Choose a **different** subnet than the one used by Sunrise Workbench, for example, we use *160.69.69.69*.
+Change the settings (IP address) of the **new** Ethernet adapter to the one you want to use - within the Network adapter settings in Windows. Choose a **different** subnet than the one used by Sunrise Workbench, for example, we use *160.69.69.69*.     
+**Alternatively**, you could open `C:\Windows\System32\drivers\etc\hosts` as Administrator and add the hostname and IP of the ROS machine you are using. This will allow to get an IP in the subnet via DHCP.
 
 Connect an Ethernet cable between the **KONI** interface and the Ethernet adapter on the **ROSCORE** side.
 
