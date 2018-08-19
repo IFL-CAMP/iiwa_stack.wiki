@@ -1,6 +1,6 @@
 ### **Set up your Sunrise Project**
 
-1. Create a Sunrise project, or load an existing one from the controller (do not create a new RoboticApplication)
+1. Create a Sunrise project, or load an existing one from the controller (default IP: 172.31.1.147).
 2. Open the StationSetup.cat file
 3. Select the _Software_ tab
 4. Enable the Servo Motion packages, this is how that page should look like :
