@@ -31,7 +31,7 @@ In this wiki, we will refer as the **ROSCORE** side for the machine equipped wit
 
 ### **Setup Guide**
 
-> IMPORTANT : A version of **Sunrise Workbench** with the **Sunrise.Connectivity** module is required to use this stack. Connectivity usually comes with an odd version number of Sunrise : 1.5, 1.7, 1.9 and 1.11 till now. If you don't have the Connectivity module, you might want to ask KUKA for it.
+> IMPORTANT : A version of **Sunrise Workbench** with the **Sunrise.Servoing** module is required to use this stack. If you don't have the Connectivity module, you might want to ask KUKA for it.
 
 First of all, you need to allow the comunication between **SUNRISE** and **ROSCORE** :    
 [**SUNRISE**](cabinet_setup)     
