@@ -16,7 +16,7 @@ It is aimed to readers familiar with both ROS and KUKA's Sunrise Workbench and R
 
 ### **Introduction**
 
-The **KUKA LBR IIWA** redundant manipulator is programmed using the KUKA's Sunrise Workbench platform and its Java APIs.   
+The **KUKA iiwa LBR** redundant manipulator is programmed using the KUKA's Sunrise Workbench platform and its Java APIs.   
 A **Sunrise project**, containing one or more **Robotic Application** that can be synchronized to the robot cabinet and executed from the **SmartPad**.    
 
 Within this software package, you will find a **Robotic Application** that can be used with the robot.   
