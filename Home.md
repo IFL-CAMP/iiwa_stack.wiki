@@ -1,6 +1,6 @@
 ## HOME
 
-This wiki aims to give all the information needed to use and extend the ROS packages for the KUKA IIWA LWR.
+This wiki aims to give all the information needed to use and extend the ROS packages for the KUKA iiwa LBR.
 
 It is aimed to readers familiar with both ROS and KUKA's Sunrise Workbench and Robotics API. This wiki might briefly introduces some concepts from both frameworks, but it doesn't want to replace their original documentation. Therefore, please refer to their respective documentation if needed.
 
