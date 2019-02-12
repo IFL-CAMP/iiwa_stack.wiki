@@ -20,12 +20,12 @@ The **KUKA iiwa LBR** redundant manipulator is programmed using the KUKA's Sunri
 A **Sunrise project**, containing one or more **Robotic Application** that can be synchronized to the robot cabinet and executed from the **SmartPad**.    
 
 Within this software package, you will find a **Robotic Application** that can be used with the robot.   
-It establishes a connection with an additional machine connected via Ethernet to the robot cabinet via ROS.   
-The additional machine, having ROS installed, will be able to send and receive ROS messages to and from the aforementioned **Robotic Application**.   
+It establishes a connection to machines connected via Ethernet to the robot cabinet via ROS.   
+The machine(s), having ROS installed, will be able to send and receive ROS messages to and from the aforementioned **Robotic Application**.   
 We make use of ROS messages already available in a mint ROS distribution as well as custom ones, made to work with the KUKA arm (*iiwa_msgs*).    
-A user is then able to manipulate the messages received from the robot and to send new ones as commands to it, simply within C++ or python code, taking leverage of all the ROS functionalities.
+A user is able to manipulate the messages received from the robot and to send new ones as commands to it, simply within C++ or Python code, taking leverage of all the ROS functionalities.
 
-In this wiki, we will refer as **ROSCORE** side for the additional machine equipped with ROS and **SUNRISE** side for anything included in robot cabinet. The following image shows a schematic overview of the system architecture :
+In this wiki, we will refer as the **ROSCORE** side for the machine equipped with ROS connected to the robot cabinet and the **SUNRISE** side for anything running on the cabinet itself. The following image shows a schematic overview of the system architecture :
 
 ![system overview][overview]
 
