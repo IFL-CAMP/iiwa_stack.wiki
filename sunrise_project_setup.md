@@ -1,48 +1,50 @@
-### **Set up your Sunrise Project**
+## Your Sunrise Project with iiwa_stack
 
-1. Within Sunrise Workbench, create a Sunrise project or load an existing one from the controller (default IP: 172.31.1.147).
-2. Open the StationSetup.cat file
-3. Select the _Software_ tab
-4. Enable the Servo Motion packages, this is how that page should look like :
+As you might know, to create and synchronize a **Sunrise project** onto the **Sunrise Cabine**t, you need to use **Sunrise Workbench**. That only officially works on **Windows 7** :fearful:, this part takes place in your favorite Windows 7 (virtual) machine and using **Sunrise Workbench**.     
+You will get **Sunrise Workbench** from **KUKA** with the installation media that come with the robot, you can get updated versions of it and the APIs asking **KUKA**.       
+We will not cover here how to install **Sunrise Workbench** and its modules, of which **Servoing** is required to install `iiwa_stack`.
+
+### Setup
+
+1. Within **Sunrise Workbench**, create a **Sunrise project** or load an existing one from the controller (default IP: 172.31.1.147).
+2. Open the **StationSetup.cat** file
+3. Select the **Software** tab
+4. Enable the Servo Motion packages, this is how that page should look like (more or less) :
 ![station][stationsetup]
 5. Save and apply changes
 
-Now you will need to add `iiwa_stack` (more precisely the content of `iiwa_ros_java`) to the Sunrise project.
+Now you will need to add `iiwa_stack` (more precisely the content of `iiwa_ros_java`) to the Sunrise project.    
+  
+You have two options:      
+1. **The correct one**, useful for developers, it will let you track your changes in `iiwa_stack` with git.
+2. **The lazy one**, good for users that do not plan to change anything within `iiwa_stack`.
 
-You could either:
+From now on, for simplicity, we will use two pseudo shell variables:    
+**IIWA_STACK_DIR**: the path to the root of the `iiwa_stack` project, you probably cloned it into this folder.    
+**SUNRISE_PROJECT_DIR**: the path to the root of your **Sunrise project** (somewhere in your file system under your **Sunrise Workspace**)
 
-- Copy iiwa_ros_java into the Sunrise Project: (changes will not be seen by git)
+#### Option #1 - symlinks (changes will be tracked by git!)
 
-    1. Copy the content of _iiwa\_stack_/_iiwa\_ros\_java_/_src_ inside the _src_ folder.
-    1. Copy the folder _iiwa\_stack_/_iiwa\_ros\_java_/_ROSJavaLib_ into the root of the project.
-    1. Inside Sunrise Workbench select all the files inside _ROSJavaLib_, right click and choose _Build Path_ -> Add to Build Path...
+1. Run the command prompt (cmd.exe) as an administrator (press the Windows key --> type cmd --> right click --> run as an administrator).
+1. type `cd $SUNRISE_PROJECT_DIR`
+1. type `mklink /D ROSJavaLib $IIWA_STACK_DIR\iiwa_ros_java\ROSJavaLib`
+1. type `cd src`
+1. type `mklink /D de $IIWA_STACK_DIR\iiwa_ros_java\src\de`
+1. Inside Sunrise Workbench select all the files inside _ROSJavaLib_, right click and choose _Build Path_ -> Add to Build Path...
 
-- Create symlinks to iiwa_ros_java: (changes will be tracked by git!)
+#### Option #2 - lazy dude (changes will not be seen by git)
 
-    1. Run the command prompt as an administrator (press windows key->type cmd->right click->run as an administrator).
-    1. type `cd \path\to\sunrise\project`
-    1. type `mklink /D ROSJavaLib ..\relative\path\to\iiwa_stack\iiwa_ros_java\ROSJavaLib`
-    1. type `cd src`
-    1. type `mklink /D de ..\relative\path\to\iiwa_stack\iiwa_ros_java\src\de`
-    1. Inside Sunrise Workbench select all the files inside _ROSJavaLib_, right click and choose _Build Path_ -> Add to Build Path...
+1. Copy the content of `$IIWA_STACK_DIR\iiwa_ros_java\src` inside the `src` folder of the **Sunrise project*.
+1. Copy the folder `$IIWA_STACK_DIR\iiwa_ros_java\ROSJavaLib` into the root of the **Sunrise project**.
+1. Inside **Sunrise Workbench** select all the files inside _ROSJavaLib_, right click and choose _Build Path_ -> Add to Build Path...
 
-❗ __IMPORTANT__ ❗   
-6. Have you already set your __Safety Configuration__? If not, you should! [**HERE**](https://github.com/SalvoVirga/iiwa_stack/wiki/safetyconf) we show how we set up ours.         
-7. Be sure the right __master_ip__ is set in the _config.txt_ file. See below.
+#### DONE
+Whatever option you choose you should now have a **Sunrise project** without any error.     
+You can now _install_ it (_Station Setup_ -> _Installation_) and then synchronize it.
 
-#### **Configuration File**
-
-From release 1.7.x, we introduced a **configuration file** that allows to easily set some parameters.   
-In the  __Java__ project you just created, you should have a **config.txt** file.     
-
-There you can set : 
-- robot_name: name of your robot, by default *iiwa*. Read more about this [HERE](namingrobot);
-- master_ip: IP of the **ROSCORE** machine you just set [HERE](roscore_setup), for example *160.69.69.100*;
-- master_port: port for ROS communication, also set [HERE](roscore_setup), by default is *11311*;
-- ntp_with_host: turns on/off the ntptimeprovider from ROSJava to sync the two machines. The default value is false, note that you need an NTP provider on the external machine if you want to set it to true.
-
-Once you properly fill this file, **everything is ready**. There should be no red sign or problem found by the IDE.
-If this is a new project? Then you first need to _Install_ it (_Station Setup_ -> _Installation_) and then synchronize it.
+# ❗ __IMPORTANT__ ❗   
+Have you already set your __Safety Configuration__? If not, you should! [**HERE**](https://github.com/SalvoVirga/iiwa_stack/wiki/safetyconf) we show how we set up ours.    
+Mind that every time you change your __Safety Configuration__ you need to reinstall the project.       
 
 [stationsetup]: https://github.com/SalvoVirga/iiwa_stack/blob/wiki/img/stationsetup.png
 [projectview]: https://github.com/SalvoVirga/iiwa_stack/blob/wiki/img/projectview.png
