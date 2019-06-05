@@ -37,15 +37,17 @@ In this wiki, we will refer as the **ROS** side for the machine equipped with RO
 2. By default the **SUNRISE** Cabinet IP address is `172.31.1.147`. Setup the network interface on the **ROS** machine to be in the same subnet. (e.g. `172.31.1.150`). Ping the **SUNRISE** Cabinet from your **ROS** machine to check that everything is fine.
 3. [Clone, build and setup iiwa_stack on your ROS machine.](roscore_setup)
 4. [Clone and setup a Sunrise Project with iiwa_stack on your SUNRISE Cabinet.](sunrise_project_setup)
-5. DONE!
+5. **DONE!**
 
 ### **Features**
 
-After the setup is done there should be (at least) a **Robotic Application** installed on the robot: **ROSSmartServo**.
-This application requires having a **ROS Master** running on the **ROS** machine connected to the cabinet. That basically means running a **roscore** or call a launch file on a terminal. If you start **ROSSmartServo** without a **ROS Master** being online, it will wait until one is started.
+After the setup is done there should be (at least) a **Robotic Application** installed on the robot: **ROSSmartServo**.       
+This application requires having a **ROS Master** running on the **ROS** machine connected to the cabinet. That basically means running a **roscore** or call a launch file on a terminal. If you start **ROSSmartServo** without a **ROS Master** being online, it will wait until one is started.        
 It should not matter which one you start first, **ROSSMartServo** or **roscore**.
 
-iiwa_stack allows users to perform the following:
+Once you start both, the robot should connect to the ROS Master (some notification will appear on the SmartPad) and everything is set. You will notice some state and control topics (and services) spawned by the Sunrise Cabinet. You can check them with `rostopic list`. 
+
+**iiwa_stack** allows users to perform the following:
 
 - [**Read the current state of the robot via ROS topics.**](readrobotstate)       
 - [**Command the robot motion in different ways via ROS topics.**](commandrobot)        
