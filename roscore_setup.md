@@ -1,32 +1,30 @@
-### Roscore side
+### ROS Machine side
 
-1. **Install ROS KINETIC or INDIGO** (if not already there) as described at http://wiki.ros.org/kinetic/Installation/Ubuntu. (till section 1.7)   
+1. **Install ROS MELODIC or KINETIC** (if not already there) as described at http://wiki.ros.org/melodic/Installation/Ubuntu.   
    It's also a good idea to install the python catkin tools     
    `sudo apt-get install python-catkin-tools`
 
 2. **Clone this repository to your workspace** (you can omit the first 3 commands if you already have one) :   
-`mkdir ros_ws && cd ros_ws && mkdir src`          
+`mkdir iiwa_stack_ws && cd iiwa_stack_ws && mkdir src`          
 `catkin_init_workspace`   
 `git clone https://github.com/IFL-CAMP/iiwa_stack.git src/iiwa_stack` 
 
 
-3. **Download dependences** :      
+3. **Download the dependences** :      
 `rosdep install --from-paths src --ignore-src -r -y`
 
 4. **Build the workspace** :  
 `catkin build`
 
-5. **Source workspace** :    
+5. **Source the workspace** :    
 `source devel/setup.bash`
 
-6. **Setup network** :    
+6. **Setup the ROS IP** :    
 Open   
 `gedit ~/.bashrc &`    
 and append these two lines at the end     
 `export ROS_IP=xxx.xxx.xxx.xxx`      
 `export ROS_MASTER_URI=http://$ROS_IP:11311`   
-With *xxx.xxx.xxx.xxx* an IP address on the same subnet of the one you used in the [**SUNRISE**](cabinet_setup) setup. Also, configure the network interface - within your Operating System - you are going to use with the same IP address. For example, we use *160.69.69.100*.    
-
-7. **Open a terminal and ping the KONI port of the cabinet**.     
-In **our case** : `ping 160.69.69.69`     
-if you get an answer, everything is ready.  
+Where *xxx.xxx.xxx.xxx* is the IP address of your ROS machine, which we previously set to be under the same subnet of your SUNRISE Cabinet ([Setup Guide Point # 2](https://github.com/IFL-CAMP/iiwa_stack/wiki#setup-guide)).          
+Then run       
+`source ~/.bashrc`    
