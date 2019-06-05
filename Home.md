@@ -25,7 +25,7 @@ The machine(s), having ROS installed, will be able to send and receive ROS messa
 We make use of ROS messages already available in a mint ROS distribution as well as custom ones, made to work with the KUKA arm (*iiwa_msgs*).    
 A user is able to manipulate the messages received from the robot and to send new ones as commands to it, simply within C++ or Python code, taking leverage of all the ROS functionalities.
 
-In this wiki, we will refer as the **ROS** side for the machine equipped with ROS connected to the robot cabinet via **the X66 port **and the **SUNRISE** side for anything running on the cabinet itself. The following image shows a schematic overview of the system architecture :
+In this wiki, we will refer as the **ROS** side for the machine equipped with ROS connected to the robot cabinet via **the X66 port** and the **SUNRISE** side for anything running on the cabinet itself. The following image shows a schematic overview of the system architecture :
 
 ![system overview][overview]
 
