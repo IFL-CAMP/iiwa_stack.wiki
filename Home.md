@@ -25,7 +25,7 @@ The machine(s), having ROS installed, will be able to send and receive ROS messa
 We make use of ROS messages already available in a mint ROS distribution as well as custom ones, made to work with the KUKA arm (*iiwa_msgs*).    
 A user is able to manipulate the messages received from the robot and to send new ones as commands to it, simply within C++ or Python code, taking leverage of all the ROS functionalities.
 
-In this wiki, we will refer as the **ROSCORE** side for the machine equipped with ROS connected to the robot cabinet and the **SUNRISE** side for anything running on the cabinet itself. The following image shows a schematic overview of the system architecture :
+In this wiki, we will refer as the **ROS** side for the machine equipped with ROS connected to the robot cabinet via **the X66 port **and the **SUNRISE** side for anything running on the cabinet itself. The following image shows a schematic overview of the system architecture :
 
 ![system overview][overview]
 
@@ -33,12 +33,10 @@ In this wiki, we will refer as the **ROSCORE** side for the machine equipped wit
 
 > IMPORTANT : A version of **Sunrise Workbench** with the **Sunrise.Servoing** module is required to use this stack. If you don't have the Connectivity module, you might want to ask KUKA for it.
 
-First of all, you need to allow the comunication between **SUNRISE** and **ROSCORE** :    
-[**SUNRISE**](cabinet_setup)     
-[**ROSCORE**](roscore_setup)     
-
-Then, synchronize our **Robotic Applications** on your robot :     
-[**SUNRISE PROJECT**](sunrise_project_setup)
+1. Connect an ethernet cable between the **X66 por**t of your SUNRISE Cabinet and your **ROS** machine
+2. By default the **SUNRISE** Cabinet IP address is `172.31.1.147`. Setup the network interface on the **ROS** machine to be in the same subnet. (e.g. `172.31.1.150`). Ping the **SUNRISE** Cabinet from your **ROS** machine to check that everything is fine.
+3. [Clone, build and setup iiwa_stack on your ROS machine.](roscore_setup)
+4. [Clone and setup a Sunrise Project with iiwa_stack on your SUNRISE Cabinet.](sunrise_project_setup)
 
 > NOTE : As for any ROS workspace, remember to source the ROS workspace containing **iiwa_stack** with `source devel/setup.bash` for any new terminal window, or add that to your `~/.bashrc`
 
