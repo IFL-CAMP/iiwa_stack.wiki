@@ -19,7 +19,6 @@ Other application specific setting might be :
 
 These are settings for a rather specific application that requires some human interaction etc, so we don't usually add them to the standard **Safety Configuration**.     
 A good idea is to create additional **ESM** and switch between them within the Java code (You don't know what **ESM**s are? Check on the KUKA manuals! They are useful).     
-We also plan to allow ESM switching from our C++/Python ROS interface in the near future.
 
 Here you can have a look at a basic **Safety Configuration** we usually use :    
 
