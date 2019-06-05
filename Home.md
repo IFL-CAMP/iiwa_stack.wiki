@@ -37,13 +37,13 @@ In this wiki, we will refer as the **ROS** side for the machine equipped with RO
 2. By default the **SUNRISE** Cabinet IP address is `172.31.1.147`. Setup the network interface on the **ROS** machine to be in the same subnet. (e.g. `172.31.1.150`). Ping the **SUNRISE** Cabinet from your **ROS** machine to check that everything is fine.
 3. [Clone, build and setup iiwa_stack on your ROS machine.](roscore_setup)
 4. [Clone and setup a Sunrise Project with iiwa_stack on your SUNRISE Cabinet.](sunrise_project_setup)
-5. Run a `roscore` on your **ROS** machine and then the **Sunrise Application** `ROSSMartServo` from your **SmartPad**.
+5. DONE!
 
 ### **Features**
 
 After the setup is done there should be (at least) a **Robotic Application** installed on the robot: **ROSSmartServo**.
-This application requires having an instance of ROS running on the machine connected to the cabinet. That basically means running a **roscore** or call a launch file on a terminal. If you start **ROSSmartServo** without a **ROS Master** being online, it will wait until one is started.
-It should not matter which one you start first, **ROSSMartServo** or the **ROS Master**.
+This application requires having a **ROS Master** running on the **ROS** machine connected to the cabinet. That basically means running a **roscore** or call a launch file on a terminal. If you start **ROSSmartServo** without a **ROS Master** being online, it will wait until one is started.
+It should not matter which one you start first, **ROSSMartServo** or **roscore**.
 
 iiwa_stack allows users to perform the following:
 
