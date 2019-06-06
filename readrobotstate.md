@@ -19,12 +19,12 @@ As for any topic in **ROS**, you can print out its stream from a command line us
    `rostopic echo /iiwa/state/JointPosition`.      
 The same applies to any other of the aforementioned topics.              
 
-### **C++ Example**
+### **C++ Interface in iiwa_ros**
 
 From code, you can simply create a **Subscriber** within a **ROS Node** to the topic you want.             
 You can easily learn that from the [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber(c%2B%2B)).          
 
-Additionally, we provide an helper class in **iiwa_ros** - surprisingly called **iiwaRos** in a moment of wild imagination - that handles all the functionalities you might need.         
+Additionally, we provide a helper class in **iiwa_ros** - surprisingly called **iiwaRos** in a moment of wild imagination - that handles all the functionalities you might need.         
 For example, you could directly use **iiwaRos** in your own ROS package to read from any of the mentioned topics:       
 
 ```c++
