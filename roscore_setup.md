@@ -10,7 +10,7 @@ Open
 and append these two lines at the end     
 `export ROS_IP=xxx.xxx.xxx.xxx`      
 `export ROS_MASTER_URI=http://$ROS_IP:11311`   
-Where *xxx.xxx.xxx.xxx* is the IP address of your ROS machine, which we previously set to be under the same subnet of your SUNRISE Cabinet ([Setup Guide Point # 2](https://github.com/IFL-CAMP/iiwa_stack/wiki#setup-guide)).          
+Where *xxx.xxx.xxx.xxx* is the **IP address** of your **ROS** machine, which we previously set to be under the same subnet of your **SUNRISE Cabinet** ([Setup Guide Point # 2](https://github.com/IFL-CAMP/iiwa_stack/wiki#setup-guide)).          
 Then run       
 `source ~/.bashrc`
 
