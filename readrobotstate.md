@@ -5,9 +5,9 @@ Once you have **ROSSmartServo** running and connected to a **ROS Master**, you a
 The following topics are available :          
 - Position of the robot joints on `/iiwa/state/JointPosition`          
 - Torque values of the robot joints on `/iiwa/state/JointTorque`       
-- Stiffness values of the robot joints on `/iiwa/state/JointStiffness` **available only if the robot is in JointImpedance Control Mode**          
-- Damping values of the robot joints on `/iiwa/state/JointDamping` **available only if the robot is in JointImpedance Control Mode**        
-- Current velocities values of the robot joints on `/iiwa/state/JointVelocity `         
+- External torques applied to the robot on `/iiwa/state/ExternalJointTorque`       
+- Current velocities values of the robot joints on `/iiwa/state/JointVelocity`    
+- A combination of joints' positions and velocities on `/iiwa/state/JointPositionVelocity`    
 - ROS's JointState of the robot on `/iiwa/state/joint_states`         
 
 - Cartesian Pose of robot (or tool) TCP on `/iiwa/state/CartesianPose`       
@@ -15,7 +15,7 @@ The following topics are available :
 
 - Signal that the robot reached its commanded destination on `/iiwa/state/DestinationReached `           
 
-As for any topic in ROS, you can print out its stream from a command line using **rostopic echo**, here is an example for the JointPosition topic :    
+As for any topic in **ROS**, you can print out its stream from a command line using **rostopic echo**, here is an example for the JointPosition topic :    
    `rostopic echo /iiwa/state/JointPosition`. The same applies to any other of the aforementioned topics.            
 
 ### **C++ Example**
