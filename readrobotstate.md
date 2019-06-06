@@ -1,6 +1,6 @@
 ### **Read the robot state**
 
-Once you have **ROSSmartServo** running and connected to a **ROS Master**, you are able to read the current state of the robot from ROS topics.
+Once you have **ROSSmartServo** running and connected to a **ROS Master**, you are able to read the current state of the robot from **ROS** topics.
 
 The following topics are available :          
 - Position of the robot joints on `/iiwa/state/JointPosition`          
