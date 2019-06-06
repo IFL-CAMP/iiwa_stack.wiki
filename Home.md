@@ -47,7 +47,7 @@ It should not matter which one you start first, **ROSSMartServo** or **roscore**
 
 Once you start both, the robot should connect to the **ROS Master** (some notification will appear on the **SmartPad**) and everything is set. You will notice some state and control topics (and services) spawned by the **Sunrise Cabinet**. You can check them with `rostopic list`. 
 
-**iiwa_stack** allows users to perform the following:
+**iiwa_stack** allows to:
 
 - [**Read the current state of the robot via ROS topics.**](readrobotstate)       
 - [**Command the robot motion in different ways via ROS topics.**](commandrobot)        
