@@ -32,4 +32,4 @@ Let's see an example that reads from `/iiwa/state/CartesianPose`:
 TBA
 ```
 
-*iiwa_ros* has a bunch of useful classes to use the **ROS** topics (to read and command the robot) and the **ROS** services (to change control mode, change velocity/acceleration and get the time left to destination). You should check it out(https://github.com/IFL-CAMP/iiwa_stack/blob/master/iiwa_ros).
+*iiwa_ros* has a bunch of useful classes to use the **ROS** topics (to read and command the robot) and the **ROS** services (to change control mode, change velocity/acceleration and get the time left to destination). You should [check it out](https://github.com/IFL-CAMP/iiwa_stack/blob/master/iiwa_ros).
