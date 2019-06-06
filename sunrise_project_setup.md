@@ -61,7 +61,7 @@ In your **Sunrise Project**, open the file `src/RoboticsAPI.data.xml` and modify
 ```
 This enables you to dynamically reconfigure some parameters that are used in the **Sunrise Application** without having to resynchronize it to the **Sunrise Cabinet**. These options will be available on the **Process Data** window of the **SmartPad**.
 
-If your RoboticsAPI.data.xml file contains or will contain something else, adjust it accordingly to your needs maintaining the items above inside the `processDataContainer` field.
+If your `RoboticsAPI.data.xml` file contains or will contain something else, adjust it accordingly to your needs maintaining the items above inside the `processDataContainer` field.
 
 #### DONE
 Whatever option you choose you should now have a **Sunrise project** without any error.     
