@@ -45,7 +45,7 @@ After the setup is done there should be (at least) a **Robotic Application** ins
 This application requires having a **ROS Master** running on the **ROS** machine connected to the cabinet. That basically means running a **roscore** or call a launch file on a terminal. If you start **ROSSmartServo** without a **ROS Master** being online, it will wait until one is started.        
 It should not matter which one you start first, **ROSSMartServo** or **roscore**.
 
-Once you start both, the robot should connect to the ROS Master (some notification will appear on the SmartPad) and everything is set. You will notice some state and control topics (and services) spawned by the Sunrise Cabinet. You can check them with `rostopic list`. 
+Once you start both, the robot should connect to the **ROS Master** (some notification will appear on the **SmartPad**) and everything is set. You will notice some state and control topics (and services) spawned by the **Sunrise Cabinet**. You can check them with `rostopic list`. 
 
 **iiwa_stack** allows users to perform the following:
 
