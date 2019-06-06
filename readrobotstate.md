@@ -24,24 +24,12 @@ The same applies to any other of the aforementioned topics.
 From code, you can simply create a **Subscriber** within a **ROS Node** to the topic you want.             
 You can easily learn that from the [ROS Tutorials](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber(c%2B%2B)).          
 
-Additionally, we provide a helper class in **iiwa_ros** - surprisingly called **iiwaRos** in a moment of wild imagination - that handles all the functionalities you might need.         
-For example, you could directly use **iiwaRos** in your own ROS package to read from any of the mentioned topics:       
+Additionally, we provide helper classes in the **iiwa_ros** package that handle all the functionalities you might need.         
+You could directly use these classes in your own ROS package to read from any of the mentioned topics.     
+Let's see an example that reads from `/iiwa/state/CartesianPose`:
 
 ```c++
-#include <iiwa_ros.h>
-[...]
-iiwa_msgs::JointPosition my_joint_position;
-iiwa_ros::iiwaRos my_iiwa_ros_object;
-[...]
-my_iiwa_ros_object.init(); // this initializes all the subscribers, publishers and services, it has to be called after you are sure a ros::init() was called.
-[...]
-bool success = false;
-if (my_iiwa_ros_object.getJointPosition(my_joint_position)) {
-    ROS_INFO_STREAM("I got a Joint Message and its contents is: " << my_joint_position.position.a1 << " " << my_joint_position.position.a2 << " " [...] );
-}
-else {
-    ROS_INFO_STREAM("No Joint Message available");
-}
+TBA
 ```
 
-*iiwaRos* has a bunch of useful methods to use the ROS topics (to read and command the robot) and the ROS services (to change control mode, change velocity/acceleration and get the time left to destination). You can check out [its methods](https://github.com/SalvoVirga/iiwa_stack/blob/master/iiwa_ros/include/iiwa_ros.h).
+*iiwa_ros* has a bunch of useful classes to use the **ROS** topics (to read and command the robot) and the **ROS** services (to change control mode, change velocity/acceleration and get the time left to destination). You should check it out(https://github.com/IFL-CAMP/iiwa_stack/blob/master/iiwa_ros).
