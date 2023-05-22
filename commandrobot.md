@@ -27,4 +27,4 @@ my_iiwa_ros_object.init(); // this initializes all the subscribers, publishers a
 my_iiwa_ros_object.setJointPosition(my_joint_position) // The robot will go to "home" position. i.e. all joints at 0.
 ```
 
-*iiwaRos* has a bunch of useful methods to use the ROS topics (to read and command the robot) and the ROS services (to change control mode, change velocity/acceleration and get the time left to destination). You can check out [its methods](https://github.com/SalvoVirga/iiwa_stack/blob/master/iiwa_ros/include/iiwa_ros.h).
+*iiwaRos* has a bunch of useful methods to use the ROS topics (to read and command the robot) and the ROS services (to change control mode, change velocity/acceleration and get the time left to destination). You can check out [its methods](https://github.com/SalvoVirga/iiwa_stack/blob/master/iiwa_ros/include/iiwa_ros/iiwa_ros.h).
